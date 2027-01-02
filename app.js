@@ -176,6 +176,9 @@ function displayRelease(details,{tags,note}) {
 }
 
 if(hosted)import('./feed.mjs').then(({watch})=>{
-  for(const details of histories)watch(details.dataset.repo,data=>displayRelease(details,data))
+  for(const details of histories) {
+    const version=details.querySelector('.version').textContent
+    watch(details.dataset.repo,data=>displayRelease(details,data),version)
+  }
   watch('commits',displayActivity)
 }).catch(()=>{}) // The embedded history stays usable offline.

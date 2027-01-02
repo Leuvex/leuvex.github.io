@@ -76,10 +76,10 @@ function validActivity(data,today) {
     Array.isArray(data.days)&&data.days.join()===activityDays(today).join()
 }
 
-export function watch(name,render) {
+export function watch(name,render,version='') {
   const key='leuvex-feed-'+name
   const commits=name==='commits'
-  const hour=3600000
+  const interval=commits?3600000:900000
   async function refresh() {
     if(document.hidden){
       document.addEventListener('visibilitychange',refresh,{once:true})
@@ -90,20 +90,20 @@ export function watch(name,render) {
     try {
       const cache=JSON.parse(localStorage.getItem(key))
       if(cache&&Number.isFinite(cache.saved)&&cache.saved<=Date.now()&&
-        (commits?validActivity(cache.data,today):validRelease(cache.data))){
+        (commits?validActivity(cache.data,today):validRelease(cache.data)&&cache.version===version)){
         data=cache.data
         saved=cache.saved
       }
     }catch{}
-    if(Date.now()-saved>=hour){
+    if(Date.now()-saved>=interval){
       try {
         data=commits?await activity(today):await history(name)
         saved=Date.now()
-        try{localStorage.setItem(key,JSON.stringify({saved,data}))}catch{}
+        try{localStorage.setItem(key,JSON.stringify({saved,data,version}))}catch{}
       }catch{} // Stick to the previous complete snapshot on network errors or rate limits.
     }
     if(data||commits)render(data)
-    setTimeout(refresh,Math.max(300000,saved+hour-Date.now()))
+    setTimeout(refresh,Math.max(300000,saved+interval-Date.now()))
   }
   refresh()
 }

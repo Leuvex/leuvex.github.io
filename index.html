@@ -18,6 +18,8 @@
   <meta name="author" content="Max (Leuvex)">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <link rel="canonical" href="https://leuvex.github.io/">
+  <link rel="alternate" type="text/markdown" href="https://leuvex.github.io/index.md">
+  <link rel="help" type="text/plain" href="https://leuvex.github.io/llms.txt">
   <link rel="alternate" hreflang="en" href="https://leuvex.github.io/">
   <link rel="alternate" hreflang="ru" href="https://leuvex.github.io/ru/">
   <link rel="alternate" hreflang="x-default" href="https://leuvex.github.io/">
@@ -43,7 +45,7 @@
   <meta name="twitter:description" content="Projects by Max (Leuvex): ytmusicapi-rs, a Rust library for YouTube Music, and Link OS firmware for the Netis MW5360 router. Browse code, API docs and releases.">
   <meta name="twitter:image" content="https://leuvex.github.io/assets/leuvex-en.png">
   <meta name="twitter:image:alt" content="Leuvex: ytmusicapi-rs and Link OS. A pixel art record and router.">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://leuvex.github.io/#website","url":"https://leuvex.github.io/","name":"Leuvex","inLanguage":["en","ru"],"author":{"@id":"https://leuvex.github.io/#max"}},{"@type":"Person","@id":"https://leuvex.github.io/#max","name":"Max","alternateName":"Leuvex","url":"https://leuvex.github.io/","sameAs":["https://github.com/Leuvex"]},{"@type":"ProfilePage","@id":"https://leuvex.github.io/#profile","url":"https://leuvex.github.io/","name":"Leuvex: Rust library for YouTube Music and Link OS firmware","description":"Projects by Max (Leuvex): ytmusicapi-rs, a Rust library for YouTube Music, and Link OS firmware for the Netis MW5360 router. Browse code, API docs and releases.","inLanguage":"en","isPartOf":{"@id":"https://leuvex.github.io/#website"},"mainEntity":{"@id":"https://leuvex.github.io/#max"},"image":"https://leuvex.github.io/assets/leuvex-en.png","mentions":[{"@type":"SoftwareSourceCode","name":"ytmusicapi-rs","url":"https://github.com/Leuvex/ytmusicapi-rs","description":"A Rust library for YouTube Music.","author":{"@id":"https://leuvex.github.io/#max"},"programmingLanguage":"Rust","codeRepository":"https://github.com/Leuvex/ytmusicapi-rs"},{"@type":"CreativeWork","name":"Link OS","url":"https://github.com/Leuvex/linkos-updates","description":"Firmware for the Netis MW5360 router.","author":{"@id":"https://leuvex.github.io/#max"}}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://leuvex.github.io/#website","url":"https://leuvex.github.io/","name":"Leuvex","inLanguage":["en","ru"],"author":{"@id":"https://leuvex.github.io/#max"}},{"@type":"Person","@id":"https://leuvex.github.io/#max","name":"Max","alternateName":"Leuvex","url":"https://leuvex.github.io/","sameAs":["https://github.com/Leuvex"]},{"@type":"ProfilePage","@id":"https://leuvex.github.io/#profile","url":"https://leuvex.github.io/","name":"Leuvex: Rust library for YouTube Music and Link OS firmware","description":"Projects by Max (Leuvex): ytmusicapi-rs, a Rust library for YouTube Music, and Link OS firmware for the Netis MW5360 router. Browse code, API docs and releases.","inLanguage":"en","isPartOf":{"@id":"https://leuvex.github.io/#website"},"mainEntity":{"@id":"https://leuvex.github.io/#max"},"image":"https://leuvex.github.io/assets/leuvex-en.png","mentions":[{"@type":"SoftwareSourceCode","name":"ytmusicapi-rs","url":"https://github.com/Leuvex/ytmusicapi-rs","description":"A Rust library for YouTube Music.","author":{"@id":"https://leuvex.github.io/#max"},"programmingLanguage":"Rust","codeRepository":"https://github.com/Leuvex/ytmusicapi-rs","version":"1.6.1"},{"@type":"CreativeWork","name":"Link OS","url":"https://github.com/Leuvex/linkos-updates","description":"Firmware for the Netis MW5360 router.","author":{"@id":"https://leuvex.github.io/#max"}}]}]}</script>
   <link rel="stylesheet" href="./style.css">
   <script defer src="./app.js"></script>
   <script defer src="./visit.js" data-endpoint="https://api-production-6ef271e3.up.railway.app/event"></script>
@@ -129,13 +131,15 @@
         <li>
           <a class="repo chosen" href="https://github.com/Leuvex/ytmusicapi-rs" target="_blank" rel="noopener"><span class="project">ytmusicapi-rs</span><p>A Rust library for YouTube Music.</p></a>
           <details name="releases" data-repo="ytmusicapi-rs">
-            <summary title="Release history: ytmusicapi-rs"><span class="sr-only">Release history: ytmusicapi-rs, </span><span class="version">v1.5.0</span></summary>
+            <summary title="Release history: ytmusicapi-rs"><span class="sr-only">Release history: ytmusicapi-rs, </span><span class="version">v1.6.1</span></summary>
             <div class="digest">
-              <span class="excerpt">Enable ytmusic-client = { version = "1.5.0", features = ["diagnostics"] } to observe individual requests.</span>
-              <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.5.0" target="_blank" rel="noopener">Release notes ↗</a>
+              <span class="excerpt">Fixed an HTTP 403 error that could occur when get_audio_stream opened a personal upload.</span>
+              <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.6.1" target="_blank" rel="noopener">Release notes ↗</a>
               <button type="button" hidden aria-expanded="false" aria-controls="tags-0">All versions</button>
             </div>
-            <div class="history versions" id="tags-0"><a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.5.0" target="_blank" rel="noopener">v1.5.0</a>
+            <div class="history versions" id="tags-0"><a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.6.1" target="_blank" rel="noopener">v1.6.1</a>
+              <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.6.0" target="_blank" rel="noopener">v1.6.0</a>
+              <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.5.0" target="_blank" rel="noopener">v1.5.0</a>
               <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.4.2" target="_blank" rel="noopener">v1.4.2</a>
               <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.4.1" target="_blank" rel="noopener">v1.4.1</a>
               <a href="https://github.com/Leuvex/ytmusicapi-rs/releases/tag/v1.4.0" target="_blank" rel="noopener">v1.4.0</a>
@@ -185,6 +189,7 @@
     <footer>
       <a href="https://github.com/Leuvex" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="https://leuvex.github.io/ytmusicapi-rs/en/" target="_blank" rel="noopener">API docs ↗</a>
+      <a href="https://leuvex.github.io/llms.txt">AI Docs</a>
       <button type="button" popovertarget="visit-info">Cookie-free analytics</button>
       <div id="visit-info" popover data-nosnippet>
         <strong>Statistics and privacy</strong>
