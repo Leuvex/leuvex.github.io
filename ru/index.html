@@ -46,6 +46,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://leuvex.github.io/#website","url":"https://leuvex.github.io/","name":"Leuvex","inLanguage":["en","ru"],"author":{"@id":"https://leuvex.github.io/#max"}},{"@type":"Person","@id":"https://leuvex.github.io/#max","name":"Max","alternateName":"Leuvex","url":"https://leuvex.github.io/","sameAs":["https://github.com/Leuvex"]},{"@type":"ProfilePage","@id":"https://leuvex.github.io/ru/#profile","url":"https://leuvex.github.io/ru/","name":"Leuvex: библиотека для YouTube Music на Rust и прошивка Link OS","description":"Проекты Макса (Leuvex): библиотека ytmusicapi-rs для работы с YouTube Music на Rust и прошивка Link OS для Netis MW5360. Исходный код, справочник API и обновления.","inLanguage":"ru","isPartOf":{"@id":"https://leuvex.github.io/#website"},"mainEntity":{"@id":"https://leuvex.github.io/#max"},"image":"https://leuvex.github.io/assets/leuvex-ru.png","mentions":[{"@type":"SoftwareSourceCode","name":"ytmusicapi-rs","url":"https://github.com/Leuvex/ytmusicapi-rs","description":"Библиотека для работы с YouTube Music на Rust.","author":{"@id":"https://leuvex.github.io/#max"},"programmingLanguage":"Rust","codeRepository":"https://github.com/Leuvex/ytmusicapi-rs"},{"@type":"CreativeWork","name":"Link OS","url":"https://github.com/Leuvex/linkos-updates","description":"Прошивка для роутера Netis MW5360.","author":{"@id":"https://leuvex.github.io/#max"}}]}]}</script>
   <link rel="stylesheet" href="../style.css">
   <script defer src="../app.js"></script>
+  <script defer src="../visit.js" data-endpoint="https://api-production-6ef271e3.up.railway.app/event"></script>
 </head>
 <body>
 <main>
@@ -184,6 +185,14 @@
     <footer>
       <a href="https://github.com/Leuvex" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="https://leuvex.github.io/ytmusicapi-rs/" target="_blank" rel="noopener">Документация API ↗</a>
+      <button type="button" popovertarget="visit-info">Статистика без cookie</button>
+      <div id="visit-info" popover data-nosnippet>
+        <strong>Как считаются посещения</strong>
+        <p>На сайте Leuvex и в справочнике мы считаем просмотры по пути страницы и домену перехода. Параметры ссылок не отправляем. Для оценки числа посетителей сервер на Railway вычисляет дневную метку из IP и данных браузера. В базе аналитики вместо них хранится метка. Данные удаляются через 30 дней.</p>
+        <p>Учитываем Do Not Track и Global Privacy Control. Настройка действует для обоих сайтов со следующего просмотра.</p>
+        <label><input type="checkbox" id="visit-opt-out" disabled> Не учитывать мои посещения</label>
+        <button type="button" popovertarget="visit-info" popovertargetaction="hide">Закрыть</button>
+      </div>
       <span class="split"></span>
       <nav class="languages" aria-label="Язык"><a lang="en" hreflang="en" href="../" aria-label="English">EN</a><span aria-hidden="true">/</span><a lang="ru" hreflang="ru" href="../ru/" aria-label="Русский" aria-current="page">RU</a></nav>
       <button hidden id="invert" type="button" aria-label="Тёмная тема" aria-pressed="false"><i></i></button>

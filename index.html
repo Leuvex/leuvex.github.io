@@ -46,6 +46,7 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://leuvex.github.io/#website","url":"https://leuvex.github.io/","name":"Leuvex","inLanguage":["en","ru"],"author":{"@id":"https://leuvex.github.io/#max"}},{"@type":"Person","@id":"https://leuvex.github.io/#max","name":"Max","alternateName":"Leuvex","url":"https://leuvex.github.io/","sameAs":["https://github.com/Leuvex"]},{"@type":"ProfilePage","@id":"https://leuvex.github.io/#profile","url":"https://leuvex.github.io/","name":"Leuvex: Rust library for YouTube Music and Link OS firmware","description":"Projects by Max (Leuvex): ytmusicapi-rs, a Rust library for YouTube Music, and Link OS firmware for the Netis MW5360 router. Browse code, API docs and releases.","inLanguage":"en","isPartOf":{"@id":"https://leuvex.github.io/#website"},"mainEntity":{"@id":"https://leuvex.github.io/#max"},"image":"https://leuvex.github.io/assets/leuvex-en.png","mentions":[{"@type":"SoftwareSourceCode","name":"ytmusicapi-rs","url":"https://github.com/Leuvex/ytmusicapi-rs","description":"A Rust library for YouTube Music.","author":{"@id":"https://leuvex.github.io/#max"},"programmingLanguage":"Rust","codeRepository":"https://github.com/Leuvex/ytmusicapi-rs"},{"@type":"CreativeWork","name":"Link OS","url":"https://github.com/Leuvex/linkos-updates","description":"Firmware for the Netis MW5360 router.","author":{"@id":"https://leuvex.github.io/#max"}}]}]}</script>
   <link rel="stylesheet" href="./style.css">
   <script defer src="./app.js"></script>
+  <script defer src="./visit.js" data-endpoint="https://api-production-6ef271e3.up.railway.app/event"></script>
 </head>
 <body>
 <main>
@@ -184,6 +185,14 @@
     <footer>
       <a href="https://github.com/Leuvex" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="https://leuvex.github.io/ytmusicapi-rs/en/" target="_blank" rel="noopener">API docs ↗</a>
+      <button type="button" popovertarget="visit-info">Cookie-free analytics</button>
+      <div id="visit-info" popover data-nosnippet>
+        <strong>How visits are counted</strong>
+        <p>Leuvex and its API docs count views by page path and referring domain. We omit URL parameters. To estimate visitor counts, the server on Railway derives a daily ID from your IP and browser information. Our analytics database stores the ID in their place. Data is deleted after 30 days.</p>
+        <p>We respect Do Not Track and Global Privacy Control. This setting applies to both sites starting with your next page view.</p>
+        <label><input type="checkbox" id="visit-opt-out" disabled> Exclude my visits</label>
+        <button type="button" popovertarget="visit-info" popovertargetaction="hide">Close</button>
+      </div>
       <span class="split"></span>
       <nav class="languages" aria-label="Language"><a lang="en" hreflang="en" href="./" aria-label="English" aria-current="page">EN</a><span aria-hidden="true">/</span><a lang="ru" hreflang="ru" href="./ru/" aria-label="Русский">RU</a></nav>
       <button hidden id="invert" type="button" aria-label="Dark theme" aria-pressed="false"><i></i></button>

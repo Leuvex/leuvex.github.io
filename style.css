@@ -351,3 +351,7 @@ html:not([data-holiday]) .holiday{display:none}
   .activity{gap:12px}
   .bars i:before{width:3px}
 }
+#visit-info{box-sizing:border-box;width:min(420px,92vw);max-height:85dvh;margin:auto;padding:22px;border:1px solid currentColor;border-radius:12px;background:var(--bg);color:var(--fg);font-size:14px;line-height:1.55}
+#visit-info p{margin:12px 0}
+#visit-info label{display:block;cursor:pointer}
+#visit-info button{margin-top:14px;text-decoration:underline}
